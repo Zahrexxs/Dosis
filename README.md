@@ -4,7 +4,7 @@
 
 **A Flutter medication reminder app.**
 
-[![CI](https://github.com/Zahrexxs/DosisApp/actions/workflows/ci.yml/badge.svg)](https://github.com/Zahrexxs/DosisApp/actions/workflows/ci.yml)
+[![CI](https://github.com/Zahrexxs/Dosis/actions/workflows/ci.yml/badge.svg)](https://github.com/Zahrexxs/Dosis/actions/workflows/ci.yml)
 ![Flutter](https://img.shields.io/badge/flutter-stable-02569B?logo=flutter&logoColor=white)
 ![Dart 3.5+](https://img.shields.io/badge/dart-3.5%2B-0175C2?logo=dart&logoColor=white)
 ![Status](https://img.shields.io/badge/status-early%20scaffold-yellow)
